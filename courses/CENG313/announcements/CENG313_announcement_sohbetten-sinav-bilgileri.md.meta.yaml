@@ -1,5 +1,5 @@
 file: CENG313_announcement_sohbetten-sinav-bilgileri.md
-sha256: b706c96b898959907e49872753da30183eec3f67dd1b4f44bb7f07296e1bd77c
+sha256: f86caf9994c590870f9ee3b077fcffda56fa5a5a2c680973dc2cd1e3d2501beb
 size: 830
 course: CENG313
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-ceng-2023-muh
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

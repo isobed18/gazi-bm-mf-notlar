@@ -1,5 +1,5 @@
 file: BM314_announcement_sohbetten-sinav-bilgileri.md
-sha256: 2fcee78af363ede4984c8a2f28e36f30b3bac3ea9cf90fa8ed14c6af8d71559c
+sha256: 97634c9d6ab3ec9bcb69548dafdd773ad85587004de309bff7a9763dfdc4bb8c
 size: 734
 course: BM314
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

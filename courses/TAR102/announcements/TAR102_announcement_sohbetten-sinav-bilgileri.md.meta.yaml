@@ -1,5 +1,5 @@
 file: TAR102_announcement_sohbetten-sinav-bilgileri.md
-sha256: 55b1e3627105921a9629040abe13cb26e314122baa6f1403a1472807c80ef4d7
+sha256: 26429fa28a5b572c89ebdaceee1da8171d353b34e8e2e162b424a7c7325fa396
 size: 818
 course: TAR102
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-ceng-2023-muh
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

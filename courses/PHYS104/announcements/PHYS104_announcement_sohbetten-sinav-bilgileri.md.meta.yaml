@@ -1,5 +1,5 @@
 file: PHYS104_announcement_sohbetten-sinav-bilgileri.md
-sha256: 0cce24ba99ca5523265ab8c03c90bd03cf139a42a65ef38195f5bb98a1936178
+sha256: 826778778473983e4371e20ac3cf742f641bc9d16b6bb975751a568a60b0b2b6
 size: 2180
 course: PHYS104
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-ceng-2023-muh,gaziuni-mf-ceng23
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

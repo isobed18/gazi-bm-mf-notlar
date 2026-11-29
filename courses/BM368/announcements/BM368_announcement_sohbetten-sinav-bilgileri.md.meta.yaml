@@ -1,5 +1,5 @@
 file: BM368_announcement_sohbetten-sinav-bilgileri.md
-sha256: 91413009cf7e305fd0cdb75335cea4ee120d6c8803a165116f7bd34905335d5c
+sha256: a0efd87f993ba445a6693b7ef566c17a94ef374f8992fe2bc2644cec086589ae
 size: 419
 course: BM368
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

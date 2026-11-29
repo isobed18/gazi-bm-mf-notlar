@@ -1,5 +1,5 @@
 file: BM103_announcement_sohbetten-sinav-bilgileri.md
-sha256: e3643bb26153afed4f501ae2a8ceb55c4525616650a627f4a7f48dfcfd1d4353
+sha256: 23875ef4617ac35308a09a4183526a6287854edd90e7bba924ee0bd2f3bf3421
 size: 2591
 course: BM103
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-ceng-2023-muh,gaziuni-mf-ceng23
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

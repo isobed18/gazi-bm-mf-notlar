@@ -1,5 +1,5 @@
 file: SECURE-CODING_announcement_sohbetten-sinav-bilgileri.md
-sha256: 9f931a0b3f52392ea803dab534607127f30e76da4e833c4546a80674977bfa40
+sha256: 75a5cb92342bc597ce5988097b57e20b60f6206f452272438a544102ce083bfb
 size: 782
 course: SECURE-CODING
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

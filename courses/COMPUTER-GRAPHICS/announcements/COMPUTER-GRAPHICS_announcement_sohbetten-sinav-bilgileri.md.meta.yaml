@@ -1,5 +1,5 @@
 file: COMPUTER-GRAPHICS_announcement_sohbetten-sinav-bilgileri.md
-sha256: 50dc40a0d99d919d03beae18f9428073bc2bacf49d31b9c0b1c619db3338755a
+sha256: e970e0b2a17e0ba7653f79dee0f8d75c071c7c3b16e7bbe967cb88eb7bc6f2bf
 size: 620
 course: COMPUTER-GRAPHICS
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

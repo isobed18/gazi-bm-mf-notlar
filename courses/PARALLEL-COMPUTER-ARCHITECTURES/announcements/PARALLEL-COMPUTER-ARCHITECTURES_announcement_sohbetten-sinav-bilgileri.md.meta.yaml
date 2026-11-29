@@ -1,5 +1,5 @@
 file: PARALLEL-COMPUTER-ARCHITECTURES_announcement_sohbetten-sinav-bilgileri.md
-sha256: 5e39b89c1459bb7d561ed976569a2a4d697654e6018177a17e0e54511f5fb5b9
+sha256: 64bebe7cb21e9d909afb4d9c70091cbaa01d44bc51b0f6ba93dd088209a42dd9
 size: 675
 course: PARALLEL-COMPUTER-ARCHITECTURES
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

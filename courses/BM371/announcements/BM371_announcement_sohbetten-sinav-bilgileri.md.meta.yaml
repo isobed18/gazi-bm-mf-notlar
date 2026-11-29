@@ -1,5 +1,5 @@
 file: BM371_announcement_sohbetten-sinav-bilgileri.md
-sha256: 5197ad80bccecabe26666a994f359d64eafd3ddf4513c955a83823db20dde1bb
+sha256: cf643efa4e99a91386270025ac0fbdd26949edcf31c7171a270419914fca74ba
 size: 1021
 course: BM371
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-bm-2021
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

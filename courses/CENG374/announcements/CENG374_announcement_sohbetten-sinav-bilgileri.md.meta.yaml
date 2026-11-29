@@ -1,5 +1,5 @@
 file: CENG374_announcement_sohbetten-sinav-bilgileri.md
-sha256: f372bea437078cf52b33e9c424ecaaaff6794ad8c4a5d25700578c60dc981e93
+sha256: 1cbe35f0159435d4f078d77eece2688c7b75e2548031f0b7e5c6ac94f4a376b5
 size: 860
 course: CENG374
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok

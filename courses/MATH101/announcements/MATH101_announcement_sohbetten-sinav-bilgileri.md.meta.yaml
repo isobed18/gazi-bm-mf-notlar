@@ -1,5 +1,5 @@
 file: MATH101_announcement_sohbetten-sinav-bilgileri.md
-sha256: 19dae77100822e89ec64d41313e5d698fa18c7bcde0b7306e200aca5d5d50dae
+sha256: dea5c70736d3b2a5191310fa8fd66f5bb63366c986e23ff7641b7f7c3d412fb5
 size: 2304
 course: MATH101
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-ceng-2023-muh,gaziuni-mf-ceng23
-added: '2026-11-22'
+added: '2026-11-29'
 status: unverified
 scan:
   verdict: ok
