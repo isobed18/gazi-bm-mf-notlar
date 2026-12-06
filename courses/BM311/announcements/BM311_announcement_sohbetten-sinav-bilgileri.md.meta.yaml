@@ -1,5 +1,5 @@
 file: BM311_announcement_sohbetten-sinav-bilgileri.md
-sha256: 73d6bef3d739d205538b2429c2e10b5082fbe4586eba76a07f8ae1c0c35f0443
+sha256: 9fe7bf7346cdd29a9079256cbde338b7f2e53f5795b3387cd92c343240ac8f2a
 size: 2976
 course: BM311
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

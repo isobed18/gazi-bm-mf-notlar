@@ -1,5 +1,5 @@
 file: DISTRIBUTED-SYSTEMS_announcement_sohbetten-sinav-bilgileri.md
-sha256: 919318bf81e2535c62da0513ae74d99557c44d1718e45239dd694eb287e4e7a1
+sha256: f753f6e15b266af99905ce272b997faaf886adf15b767a146e33acd5eb57716c
 size: 609
 course: DISTRIBUTED-SYSTEMS
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

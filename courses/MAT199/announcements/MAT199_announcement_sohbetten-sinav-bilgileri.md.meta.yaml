@@ -1,5 +1,5 @@
 file: MAT199_announcement_sohbetten-sinav-bilgileri.md
-sha256: b477915009d3485ef9fb693440cfa4bca3a7f4c4090feb43b39cb08f6a5cd6c2
+sha256: 7d49faff227a833576073cd6f5b84305221daab65e50fbea9db8ed819c822508
 size: 2497
 course: MAT199
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-ceng-2023-muh,gaziuni-mf-ceng23
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

@@ -1,7 +1,7 @@
 # CENG442 – Sohbetlerden derlenen sınav bilgileri
 
 Microservice Based Software Development · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 2 bilgi
-Derleme: 2026-11-29
+Derleme: 2026-12-06
 
 ## 2026-2027 Güz
 

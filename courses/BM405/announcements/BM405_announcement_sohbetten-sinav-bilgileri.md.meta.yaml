@@ -1,5 +1,5 @@
 file: BM405_announcement_sohbetten-sinav-bilgileri.md
-sha256: a8f303d2e37ff5043a5aa9f308376590b542522717083a18fe59ad2bd3c4a24c
+sha256: 59157c7e92930303729646d832894ac2753f8935641416afb1525adea8c110e2
 size: 862
 course: BM405
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021,messy-from-you
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

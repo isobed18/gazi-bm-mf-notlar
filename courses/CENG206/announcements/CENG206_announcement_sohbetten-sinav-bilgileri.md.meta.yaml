@@ -1,5 +1,5 @@
 file: CENG206_announcement_sohbetten-sinav-bilgileri.md
-sha256: 41f1fb843f9d60b0e9869d0b2968d11ac4f9f159d0108c28ef25deb4000b56b8
+sha256: ad4d4a3ccada1a21fc3847ca9df4dda763dcf6c5ac268043cca4ab155b85935b
 size: 7149
 course: CENG206
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

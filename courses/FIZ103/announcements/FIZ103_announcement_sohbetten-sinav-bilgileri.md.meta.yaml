@@ -1,5 +1,5 @@
 file: FIZ103_announcement_sohbetten-sinav-bilgileri.md
-sha256: b1951870e2efc7d4a9fbda4ef545fe777af3076dafe88ae1fc0898d7fcb5182d
+sha256: 4dd16df787862e8970332b02bb2ccddd3f3ef409fde0d47f8be6171c057b1c97
 size: 2391
 course: FIZ103
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-ceng-2023-muh,gaziuni-mf-ceng23
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

@@ -1,7 +1,7 @@
 # BM402 – Sohbetlerden derlenen sınav bilgileri
 
 Bilgisayar Ağları · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 8 bilgi
-Derleme: 2026-11-29
+Derleme: 2026-12-06
 
 ## 2026-2027 Güz
 

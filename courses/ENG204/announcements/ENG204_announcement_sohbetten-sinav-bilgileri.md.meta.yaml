@@ -1,5 +1,5 @@
 file: ENG204_announcement_sohbetten-sinav-bilgileri.md
-sha256: 70c4ab92d0aeb1de8db28eb001da01f928db5632d66ef0638bf83a377a1fcca2
+sha256: 6e8f3af71443ef5641e47ea6ac82697f6a48bc7a280d2dc4b4b7159af20ea9c0
 size: 705
 course: ENG204
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

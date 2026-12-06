@@ -1,5 +1,5 @@
 file: BM466_announcement_sohbetten-sinav-bilgileri.md
-sha256: 1d5bff3125c1c7f7eca56af221362d9c5e881c1ebedaa1fb9df36e7e19e2cc3a
+sha256: 48521f5320b7599e302b52c71e97ca366b18136809fe8d7b3cdf08aeb17b0e50
 size: 450
 course: BM466
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok

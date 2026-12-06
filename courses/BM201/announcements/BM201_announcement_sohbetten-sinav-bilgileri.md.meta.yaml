@@ -1,5 +1,5 @@
 file: BM201_announcement_sohbetten-sinav-bilgileri.md
-sha256: d6df689dc0d2328720d7da79bdb0542f8100f257756da06b0b88fe3553fc01e3
+sha256: 8823032333f01165d716cbdf94600ac729ca37862a0fe725dcb6ddcb4759288f
 size: 390
 course: BM201
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-mf-bm-2-sinif
-added: '2026-11-29'
+added: '2026-12-06'
 status: unverified
 scan:
   verdict: ok
