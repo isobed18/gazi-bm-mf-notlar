@@ -1,5 +1,5 @@
 file: ISG401_announcement_sohbetten-sinav-bilgileri.md
-sha256: 49fc17be1dc4ed9d17b02514e722eff11b1141c3b365ce32a85fad4873b7924a
+sha256: 0053b909d1e1e456c75293254a5ce0cd8688abc9d566a7e8687b1b5141c15ac5
 size: 334
 course: ISG401
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

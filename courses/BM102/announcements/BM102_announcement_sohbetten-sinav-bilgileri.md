@@ -1,7 +1,7 @@
 # BM102 – Sohbetlerden derlenen sınav bilgileri
 
 Bilgisayar Programlama II · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 7 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2023-2024 Bahar
 

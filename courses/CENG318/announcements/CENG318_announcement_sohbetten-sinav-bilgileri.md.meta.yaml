@@ -1,5 +1,5 @@
 file: CENG318_announcement_sohbetten-sinav-bilgileri.md
-sha256: 77ea18777d1637c9ac5eecdcca547a4aa9a5d7d58799c7f4f5e92b4ba767fa50
+sha256: 8674685aa636d19845d4553436e128902dc3b7fccadf61a5b1445a23505188ce
 size: 2268
 course: CENG318
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021,gazi-ceng-2023-muh,messy-from-you
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

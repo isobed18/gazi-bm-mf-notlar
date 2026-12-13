@@ -1,7 +1,7 @@
 # BM309 – Sohbetlerden derlenen sınav bilgileri
 
 İşletim Sistemleri · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 14 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2026-2027 Güz
 

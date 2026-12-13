@@ -1,5 +1,5 @@
 file: TUR102_announcement_sohbetten-sinav-bilgileri.md
-sha256: 6a258dc58be67f7d52487f680b9af961d22fcaa6efe0ed9e951376ef8b4c1c36
+sha256: e8e0a5068196e48ce6a6492f2d66de815a812457bdd447d5c1c3d049fbe8930b
 size: 329
 course: TUR102
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

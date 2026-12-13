@@ -1,7 +1,7 @@
 # BM207 – Sohbetlerden derlenen sınav bilgileri
 
 Olasılık ve İstatistik · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 10 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2026-2027 Güz
 

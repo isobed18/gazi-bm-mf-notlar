@@ -1,7 +1,7 @@
 # BM188 – Sohbetlerden derlenen sınav bilgileri
 
 İşletme Ekonomisi ve Yönetimi · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 4 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2023-2024 Bahar
 

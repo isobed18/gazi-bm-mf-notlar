@@ -1,7 +1,7 @@
 # CENG394 – Sohbetlerden derlenen sınav bilgileri
 
 File Organization · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 6 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2025-2026 Güz
 

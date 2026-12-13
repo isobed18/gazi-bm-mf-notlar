@@ -1,7 +1,7 @@
 # CENG205 – Sohbetlerden derlenen sınav bilgileri
 
 Data Structures · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 17 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2025-2026 Bahar
 

@@ -1,7 +1,7 @@
 # BM405 – Sohbetlerden derlenen sınav bilgileri
 
 Girişimcilik ve İnovasyon · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 3 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2026-2027 Güz
 

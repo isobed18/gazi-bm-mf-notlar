@@ -1,7 +1,7 @@
 # FIZ103 – Sohbetlerden derlenen sınav bilgileri
 
 Fizik I · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 11 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2023-2024 Güz
 

@@ -1,5 +1,5 @@
 file: BM309_announcement_sohbetten-sinav-bilgileri.md
-sha256: bc3b1f72bf3d3e7a13e17a445f838e55ed39541b09442865c6f9c6b8412d0f03
+sha256: 0f8623cbe0a8b17de4bfe4682eb2781b236a326964c1f447994c3e0ae6414797
 size: 3470
 course: BM309
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh,gazi-mf-bm-2-sinif,gaziuni-mf-ceng23,messy-from-you
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

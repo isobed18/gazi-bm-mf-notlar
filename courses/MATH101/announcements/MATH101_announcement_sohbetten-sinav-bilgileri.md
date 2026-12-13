@@ -1,7 +1,7 @@
 # MATH101 – Sohbetlerden derlenen sınav bilgileri
 
 Mathematics I · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 10 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2023-2024 Güz
 

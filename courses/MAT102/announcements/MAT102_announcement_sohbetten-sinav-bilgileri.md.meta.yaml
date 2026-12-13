@@ -1,5 +1,5 @@
 file: MAT102_announcement_sohbetten-sinav-bilgileri.md
-sha256: b4f1d4a16b57c735856f547ef0a463e13801246344dc3c47f86b0503b880bf6d
+sha256: 51e922f820ed50c87c306ff941723617a485b53c4593289f88ece087755adc08
 size: 2905
 course: MAT102
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-ceng-2023-muh
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

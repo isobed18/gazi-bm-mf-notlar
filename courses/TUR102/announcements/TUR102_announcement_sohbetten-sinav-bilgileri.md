@@ -1,7 +1,7 @@
 # TUR102 – Sohbetlerden derlenen sınav bilgileri
 
 Türk Dili II · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 1 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2024-2025 Bahar
 

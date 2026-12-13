@@ -1,7 +1,7 @@
 # PHYS104 – Sohbetlerden derlenen sınav bilgileri
 
 Fizik II · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 11 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2024-2025 Güz
 

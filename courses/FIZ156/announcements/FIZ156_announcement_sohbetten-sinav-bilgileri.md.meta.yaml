@@ -1,5 +1,5 @@
 file: FIZ156_announcement_sohbetten-sinav-bilgileri.md
-sha256: c93e240c98a568435cefbff8f77fbdb310f3d13469071d1bee0fce464a41e9e0
+sha256: ac8deb0231a5bfb7c5100b7a74903639aca16e8e8388c4a446e0d15317ca60c7
 size: 856
 course: FIZ156
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-ceng-2023-muh
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

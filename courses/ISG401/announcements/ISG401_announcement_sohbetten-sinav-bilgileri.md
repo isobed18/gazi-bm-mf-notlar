@@ -1,7 +1,7 @@
 # ISG401 – Sohbetlerden derlenen sınav bilgileri
 
 İş Sağlığı ve Güvenliği I · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 1 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2025-2026 Güz
 

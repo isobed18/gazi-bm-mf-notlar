@@ -1,5 +1,5 @@
 file: CENG454_announcement_sohbetten-sinav-bilgileri.md
-sha256: f8840b8bfaea4072592255d61c1cc0f5674d459d946b9aa724931db827f16124
+sha256: 34dff29dc7cc072f63fe7dfcf78de498b3e07aaef09474b3510620d73bace445
 size: 965
 course: CENG454
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021,gazi-ceng-2023-muh
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

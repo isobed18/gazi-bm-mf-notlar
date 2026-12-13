@@ -1,7 +1,7 @@
 # CENG313 – Sohbetlerden derlenen sınav bilgileri
 
 Introduction to Data Science · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 3 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2025-2026 Güz
 

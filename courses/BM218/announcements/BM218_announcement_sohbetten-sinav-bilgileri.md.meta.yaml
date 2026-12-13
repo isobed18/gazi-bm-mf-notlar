@@ -1,5 +1,5 @@
 file: BM218_announcement_sohbetten-sinav-bilgileri.md
-sha256: 785b1a231394984fdd651d810ba7c66d5bb79174d51aa227cea9693496f61639
+sha256: 430bc8ed7bb9a634bed0e63f9a62d62b88d5c3849c5144b9935e3c84592e6995
 size: 6270
 course: BM218
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

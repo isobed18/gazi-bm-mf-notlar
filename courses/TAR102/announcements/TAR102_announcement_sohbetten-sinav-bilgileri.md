@@ -1,7 +1,7 @@
 # TAR102 – Sohbetlerden derlenen sınav bilgileri
 
 Atatürk İlkeleri ve İnkılap Tarihi II · Kaynak: sınıf grup sohbetleri · doğrulanmadı (öğrenci aktarımı) · 3 bilgi
-Derleme: 2026-12-06
+Derleme: 2026-12-13
 
 ## 2023-2024 Bahar
 

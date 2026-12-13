@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-06T21:00:36",
+ "generated": "2026-12-13T21:00:35",
  "count": 650,
  "resources": [
   {
    "file": "BM101_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "fd3044ac557fe4ec883d52dcf5060a0d5d24188ba88341be346475a96abc47e5",
+   "sha256": "d0b95ea34d0ec08953b98916144fc5c0f76ff467c5d3b29c3d69b9d80eba4466",
    "size": 2754,
    "course": "BM101",
    "kind": "announcement",
@@ -15,7 +15,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -288,7 +288,7 @@
   },
   {
    "file": "BM102_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "829b7e284d572964262ecf1ff28ea2a40e9b45c860b92e5f54137468defdede6",
+   "sha256": "dc621e57c37008913b3c1ac674d67739786f203c44b0765c7040c97cff717e88",
    "size": 1603,
    "course": "BM102",
    "kind": "announcement",
@@ -299,7 +299,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -403,7 +403,7 @@
   },
   {
    "file": "BM103_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "9d661637811e133b6eb39e8b82bff6031fa6f4fcb41f0933d57358b2ad510584",
+   "sha256": "1071cebb1341886a610b2899017f89758917734073587f56f5c2c4954c427d1a",
    "size": 2591,
    "course": "BM103",
    "kind": "announcement",
@@ -414,7 +414,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -744,7 +744,7 @@
   },
   {
    "file": "BM104_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "793cfb479e4ebef6d611e2f3eaac44597801a7bd9ec3c73a9a27656085aa34f5",
+   "sha256": "ae701917405fa0f8ec10d14051b79fc9ceb14adcdb4f6b4aa35abaede1ed62b8",
    "size": 2607,
    "course": "BM104",
    "kind": "announcement",
@@ -755,7 +755,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -998,7 +998,7 @@
   },
   {
    "file": "BM188_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "47cad5619523bb21fc55b9e869ee5b895b0723ae99c07f15d44907a9a6303892",
+   "sha256": "e0fec098e314d6c63746c12df2e09be96234b52699798486d7e0b5a8e2e959d7",
    "size": 1039,
    "course": "BM188",
    "kind": "announcement",
@@ -1009,7 +1009,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -1041,7 +1041,7 @@
   },
   {
    "file": "BM201_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "8823032333f01165d716cbdf94600ac729ca37862a0fe725dcb6ddcb4759288f",
+   "sha256": "b3ea19fa22e3173abb507291831dfb69e04b80083709f4733d3af8035e64ca5e",
    "size": 390,
    "course": "BM201",
    "kind": "announcement",
@@ -1052,7 +1052,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-mf-bm-2-sinif"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -1268,7 +1268,7 @@
   },
   {
    "file": "BM207_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "bd3f80c6cb7fbed271bcf8c4d2ec601da8613a38d42af0c4134003dbd6e9745a",
+   "sha256": "7d8db4c85cb80821226adb3292a0070bddaad3be4751d610a73b6e4165bd488e",
    "size": 2164,
    "course": "BM207",
    "kind": "announcement",
@@ -1279,7 +1279,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh,gazi-mf-bm-2-sinif,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -1333,7 +1333,7 @@
   },
   {
    "file": "BM211_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "bc136190f270eb09acf7126644260cbc336cc8c31b886fcbbe76ccdbb47ed101",
+   "sha256": "e7b5434762206f0993dafabcf3c08ec0643200d1f05ec757d076a76fd7ae0fd4",
    "size": 5931,
    "course": "BM211",
    "kind": "announcement",
@@ -1344,7 +1344,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh,gazi-mf-bm-2-sinif"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -1943,7 +1943,7 @@
   },
   {
    "file": "BM218_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "785b1a231394984fdd651d810ba7c66d5bb79174d51aa227cea9693496f61639",
+   "sha256": "430bc8ed7bb9a634bed0e63f9a62d62b88d5c3849c5144b9935e3c84592e6995",
    "size": 6270,
    "course": "BM218",
    "kind": "announcement",
@@ -1954,7 +1954,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -2461,7 +2461,7 @@
   },
   {
    "file": "BM222_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "c27c789239c283579cd0eac5c1657639094120c669d554d19693d6cb3e69d5f5",
+   "sha256": "be8bdac1392c45609d4b33b2e1ba15e02239db16836f37087e53d1532c273f63",
    "size": 4886,
    "course": "BM222",
    "kind": "announcement",
@@ -2472,7 +2472,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -2751,7 +2751,7 @@
   },
   {
    "file": "BM224_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "eb6ca7cfb1bb232211d64ccb12d4d869dfda58f3f818f34154500d3386543254",
+   "sha256": "cc754d36920495d35c0d2c1fbffaf683121c7f4289158aa392f1bd43cbaca0f3",
    "size": 4185,
    "course": "BM224",
    "kind": "announcement",
@@ -2762,7 +2762,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -2970,7 +2970,7 @@
   },
   {
    "file": "BM303_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "f343a60b905bb36d33237ae7951f49a14a099e0bda8a2ab5a187fb7a88f99928",
+   "sha256": "92c1ea923a98d1fa0c8f28120a4623d68af98275353e9f1a07f78c9c6378be4c",
    "size": 1322,
    "course": "BM303",
    "kind": "announcement",
@@ -2981,7 +2981,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -3175,7 +3175,7 @@
   },
   {
    "file": "BM309_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "bc3b1f72bf3d3e7a13e17a445f838e55ed39541b09442865c6f9c6b8412d0f03",
+   "sha256": "0f8623cbe0a8b17de4bfe4682eb2781b236a326964c1f447994c3e0ae6414797",
    "size": 3470,
    "course": "BM309",
    "kind": "announcement",
@@ -3186,7 +3186,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh,gazi-mf-bm-2-sinif,gaziuni-mf-ceng23,messy-from-you"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -3541,7 +3541,7 @@
   },
   {
    "file": "BM311_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "9fe7bf7346cdd29a9079256cbde338b7f2e53f5795b3387cd92c343240ac8f2a",
+   "sha256": "ac6ce076e72834a436e5cf6be28fc6fdef7081a1bfc5e94a57a1a0232e5aae6f",
    "size": 2976,
    "course": "BM311",
    "kind": "announcement",
@@ -3552,7 +3552,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -4010,7 +4010,7 @@
   },
   {
    "file": "BM314_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "5b388a48b508480b63a823a46a57d223a6fcde2eb8fd50f58e85167d8c10b7f2",
+   "sha256": "73db1de91de7e8f1f076d75ed0d2be0b7a936dee86566b9aca0e4df487490bdc",
    "size": 734,
    "course": "BM314",
    "kind": "announcement",
@@ -4021,7 +4021,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -4232,7 +4232,7 @@
   },
   {
    "file": "BM358_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "2852bc8ccdd68f270b112be2d7c3341537833463fd8adb68a0b9be2bd4ace7dc",
+   "sha256": "34291074c71806b1db07c2bed854a87cde4057e3f8dd400292a0efcb1448d208",
    "size": 522,
    "course": "BM358",
    "kind": "announcement",
@@ -4243,7 +4243,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -4338,7 +4338,7 @@
   },
   {
    "file": "BM368_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "14c3b4eaf90e5db4a9cb1d7d421ad90c82a66b06d382559a2635fb79df2c1f7a",
+   "sha256": "c8640231283e6d01be51c8ab33226dd2d2f922819dc2db66a1c02e83313ee2eb",
    "size": 419,
    "course": "BM368",
    "kind": "announcement",
@@ -4349,7 +4349,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -4551,7 +4551,7 @@
   },
   {
    "file": "BM371_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "68e747b073e40b16d2bd34f8ba328b6aa3a07682718e5bf58d61d92756bd72c1",
+   "sha256": "82d1f63bb536030dfa0bd06bfe7659ca47b508a584d6c220fdd0896c1a843e64",
    "size": 1021,
    "course": "BM371",
    "kind": "announcement",
@@ -4562,7 +4562,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -4881,7 +4881,7 @@
   },
   {
    "file": "BM402_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "6e33acac953e00f8a3a2ca472a2e807398adc0feee3225011750c3df0ec19a44",
+   "sha256": "9754a2816213b2571298e95e999e16f24abfefc2e6816577947f348ee673f0ee",
    "size": 1676,
    "course": "BM402",
    "kind": "announcement",
@@ -4892,7 +4892,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021,messy-from-you"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -5047,7 +5047,7 @@
   },
   {
    "file": "BM405_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "59157c7e92930303729646d832894ac2753f8935641416afb1525adea8c110e2",
+   "sha256": "41dcfcc4b6d8350a6cd773a8bf6ea5f2db8c17d7bce8820ddc44e27a0762d934",
    "size": 862,
    "course": "BM405",
    "kind": "announcement",
@@ -5058,7 +5058,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021,messy-from-you"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -5134,7 +5134,7 @@
   },
   {
    "file": "BM466_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "48521f5320b7599e302b52c71e97ca366b18136809fe8d7b3cdf08aeb17b0e50",
+   "sha256": "46c0557169ef41e84826c5ce223e3e49a5526b0fe6287834cbbeed073e110a97",
    "size": 450,
    "course": "BM466",
    "kind": "announcement",
@@ -5145,7 +5145,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -5288,7 +5288,7 @@
   },
   {
    "file": "CENG106_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "33eec9565aba12708fe9cc16810f4aff5b96964f3547fedb1cacc22f014bbd32",
+   "sha256": "61acfe50b35727f7f5dc63eacdd0afbdc357890825fada8940ea2986663765de",
    "size": 6458,
    "course": "CENG106",
    "kind": "announcement",
@@ -5299,7 +5299,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -6000,7 +6000,7 @@
   },
   {
    "file": "CENG205_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "2fee8342f53a4e7f5189eafa4093280858c01037de4dc4cb7e2ec38f98087704",
+   "sha256": "6185276892dbe126ffb84b32b92f3d0b584daeed1d53c87edcc8f7595662dcb1",
    "size": 4248,
    "course": "CENG205",
    "kind": "announcement",
@@ -6011,7 +6011,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -6145,7 +6145,7 @@
   },
   {
    "file": "CENG206_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "ad4d4a3ccada1a21fc3847ca9df4dda763dcf6c5ac268043cca4ab155b85935b",
+   "sha256": "919f78998ea8bbd981746de941d16bfeb973674aa563afecadcc205b6f7cdfdf",
    "size": 7149,
    "course": "CENG206",
    "kind": "announcement",
@@ -6156,7 +6156,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -6371,7 +6371,7 @@
   },
   {
    "file": "CENG313_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "991bd4766fd024a2394a15a75c7d2d63e078b9a588a737c664bc4bc41782478e",
+   "sha256": "1574175f036c55e2f98356755a5f7a72ceb45bac2d02db0eb47c0710ecd91403",
    "size": 830,
    "course": "CENG313",
    "kind": "announcement",
@@ -6382,7 +6382,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -6482,7 +6482,7 @@
   },
   {
    "file": "CENG316_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "349ac79d708bf6a3d228c2a3980ac3d1b277dd49969b73282278e3dcd93a1d10",
+   "sha256": "b8ee97412056742469da2717b77419e7dd744de91e0aaa53f6cb0611a04cc275",
    "size": 1648,
    "course": "CENG316",
    "kind": "announcement",
@@ -6493,7 +6493,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021,gazi-ceng-2023-muh,messy-from-you"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -6906,7 +6906,7 @@
   },
   {
    "file": "CENG318_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "77ea18777d1637c9ac5eecdcca547a4aa9a5d7d58799c7f4f5e92b4ba767fa50",
+   "sha256": "8674685aa636d19845d4553436e128902dc3b7fccadf61a5b1445a23505188ce",
    "size": 2268,
    "course": "CENG318",
    "kind": "announcement",
@@ -6917,7 +6917,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021,gazi-ceng-2023-muh,messy-from-you"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -7217,7 +7217,7 @@
   },
   {
    "file": "CENG374_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "66906dcc1f2835b73fca74fe2221f04a2721698c3dae3b69084b991afc94cf49",
+   "sha256": "05363473eea9fa09cb8dbfc7de14ffbbc684e7bacfe4413ec834ffdd541625c6",
    "size": 860,
    "course": "CENG374",
    "kind": "announcement",
@@ -7228,7 +7228,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -7406,7 +7406,7 @@
   },
   {
    "file": "CENG394_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "a3876ba297c4327a31e46688f99df908bceeaa50b6ae4880fb93b72302286bb3",
+   "sha256": "ed3af3b298da6d5ced837864579d8df88a5e646fc6d270d2020ab321bae8249c",
    "size": 1479,
    "course": "CENG394",
    "kind": "announcement",
@@ -7417,7 +7417,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -7608,7 +7608,7 @@
   },
   {
    "file": "CENG442_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "58a23ee364ca5dbe321b583e5944e6e51f38d09fd2b4749e9c4aa2bb3a5e945a",
+   "sha256": "c431aadedf86ede3840ee5706cd4967a5fe0a67c912dfeb06f079fc249680b8a",
    "size": 693,
    "course": "CENG442",
    "kind": "announcement",
@@ -7619,7 +7619,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021,messy-from-you"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -7672,7 +7672,7 @@
   },
   {
    "file": "CENG454_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "f8840b8bfaea4072592255d61c1cc0f5674d459d946b9aa724931db827f16124",
+   "sha256": "34dff29dc7cc072f63fe7dfcf78de498b3e07aaef09474b3510620d73bace445",
    "size": 965,
    "course": "CENG454",
    "kind": "announcement",
@@ -7683,7 +7683,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -8306,7 +8306,7 @@
   },
   {
    "file": "CENG483_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "fd2dd0c0e7eeabe9ecb57e436f39f99e2aff102199437754d5732bc9a2f11176",
+   "sha256": "862f57459c4a5f6c8b7f5b6bdfc2fc3f0bb6dc8ce8f75d1530c137f541deb36e",
    "size": 1231,
    "course": "CENG483",
    "kind": "announcement",
@@ -8317,7 +8317,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -8545,7 +8545,7 @@
   },
   {
    "file": "COMPUTER-GRAPHICS_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "48bfcd61611e3b9b453baebe47fce1fb5b6da3990375fb5cb3efe9933cc8d1d7",
+   "sha256": "ed7f2be1e4ed756a7e1c923512849e2e6d40e60368a0f256cd0f228e7dc913bb",
    "size": 620,
    "course": "COMPUTER-GRAPHICS",
    "kind": "announcement",
@@ -8556,7 +8556,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -8591,7 +8591,7 @@
   },
   {
    "file": "DISTRIBUTED-SYSTEMS_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "f753f6e15b266af99905ce272b997faaf886adf15b767a146e33acd5eb57716c",
+   "sha256": "8f9d7b9067000f5b6ff6ec179701997c27324df4540357a683528cb9460e7201",
    "size": 609,
    "course": "DISTRIBUTED-SYSTEMS",
    "kind": "announcement",
@@ -8602,7 +8602,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -8613,7 +8613,7 @@
   },
   {
    "file": "ENG103_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "1469c747e5e346c85630974c4d0e9ec705afbef23038e0289afce3acc0933581",
+   "sha256": "d93b7b1a8b1451c878ba1e3e9a7cb9f936fa420c3bdbf1daaf61fb3d01cc17f8",
    "size": 376,
    "course": "ENG103",
    "kind": "announcement",
@@ -8624,7 +8624,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -8832,7 +8832,7 @@
   },
   {
    "file": "ENG203_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "9c837b1c58a3ba690f70f2ec3258d29f2b5364cbaba872b9a1889a6a9c671376",
+   "sha256": "9b08ed3c48317b75d96eb941d3c656a1b95bca646e364aefc565732719a1b33a",
    "size": 1510,
    "course": "ENG203",
    "kind": "announcement",
@@ -8843,7 +8843,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -9049,7 +9049,7 @@
   },
   {
    "file": "ENG204_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "6e8f3af71443ef5641e47ea6ac82697f6a48bc7a280d2dc4b4b7159af20ea9c0",
+   "sha256": "8a94ae31d14b6248596b7a41cb4633210d2ecbb7c6a86a0ea0021c3fa3547c52",
    "size": 705,
    "course": "ENG204",
    "kind": "announcement",
@@ -9060,7 +9060,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -9471,7 +9471,7 @@
   },
   {
    "file": "FIZ103_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "4dd16df787862e8970332b02bb2ccddd3f3ef409fde0d47f8be6171c057b1c97",
+   "sha256": "83e73932d268f14cb8e8905a0a764015a708c7c63e1adc5a0709411760f2edae",
    "size": 2391,
    "course": "FIZ103",
    "kind": "announcement",
@@ -9482,7 +9482,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -10121,7 +10121,7 @@
   },
   {
    "file": "FIZ156_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "c93e240c98a568435cefbff8f77fbdb310f3d13469071d1bee0fce464a41e9e0",
+   "sha256": "ac8deb0231a5bfb7c5100b7a74903639aca16e8e8388c4a446e0d15317ca60c7",
    "size": 856,
    "course": "FIZ156",
    "kind": "announcement",
@@ -10132,7 +10132,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -10186,7 +10186,7 @@
   },
   {
    "file": "ISG401_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "49fc17be1dc4ed9d17b02514e722eff11b1141c3b365ce32a85fad4873b7924a",
+   "sha256": "0053b909d1e1e456c75293254a5ce0cd8688abc9d566a7e8687b1b5141c15ac5",
    "size": 334,
    "course": "ISG401",
    "kind": "announcement",
@@ -10197,7 +10197,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -10938,7 +10938,7 @@
   },
   {
    "file": "ISG402_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "748c735161ad2138002c08e926bafdfe8481aa1d97e6b6678e6bcd4631753ea5",
+   "sha256": "6452bff680c8531427fe60ca7d5425a4840bd8743edb2d89cd33a7f7766c782b",
    "size": 375,
    "course": "ISG402",
    "kind": "announcement",
@@ -10949,7 +10949,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -11225,7 +11225,7 @@
   },
   {
    "file": "MAT102_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "b4f1d4a16b57c735856f547ef0a463e13801246344dc3c47f86b0503b880bf6d",
+   "sha256": "51e922f820ed50c87c306ff941723617a485b53c4593289f88ece087755adc08",
    "size": 2905,
    "course": "MAT102",
    "kind": "announcement",
@@ -11236,7 +11236,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -11653,7 +11653,7 @@
   },
   {
    "file": "MAT199_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "7d49faff227a833576073cd6f5b84305221daab65e50fbea9db8ed819c822508",
+   "sha256": "a1302829c9e0331f308307bc185bc99d539de804113141e336462af3c653f21b",
    "size": 2497,
    "course": "MAT199",
    "kind": "announcement",
@@ -11664,7 +11664,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -11962,7 +11962,7 @@
   },
   {
    "file": "MATH101_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "bc2967d968538b9c65da07a91e1c6317dadfbfd3cf5ef2eabc18f5f28d84e847",
+   "sha256": "d9d0faa22bb8409ca481e58b67af73cf4aad3bd1833c0594b83638883e9ddde9",
    "size": 2304,
    "course": "MATH101",
    "kind": "announcement",
@@ -11973,7 +11973,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -12696,7 +12696,7 @@
   },
   {
    "file": "MATH201_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "87062b89f70ea4d4ed0b40088cf85c8920a224a6e8992460b28ad5c26d404219",
+   "sha256": "d07555249a654ce4f1341ff6a3f1e6a66d358d17a99af4b683b5257068e7cb89",
    "size": 2540,
    "course": "MATH201",
    "kind": "announcement",
@@ -12707,7 +12707,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh,gazi-mf-bm-2-sinif"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -13026,7 +13026,7 @@
   },
   {
    "file": "PARALLEL-COMPUTER-ARCHITECTURES_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "c82be0d836d3fb131f6e09c876bdb01b928455d68d4bdece2a549a31c6448f22",
+   "sha256": "76f2d7152a53ee918dac32abb2aa94e7ea3a2467697d21c43e83e0b1441d48e8",
    "size": 675,
    "course": "PARALLEL-COMPUTER-ARCHITECTURES",
    "kind": "announcement",
@@ -13037,7 +13037,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -13072,7 +13072,7 @@
   },
   {
    "file": "PHYS104_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "ee2a4daea665fe62e3bfc3b1088ee99162d99c2725061ef6230d031f9ffdacc4",
+   "sha256": "384851cf921d9146fd27d6f9a46ba089b80d0cfdbf268c1d05d068fe81213fcb",
    "size": 2180,
    "course": "PHYS104",
    "kind": "announcement",
@@ -13083,7 +13083,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh,gaziuni-mf-ceng23"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -13314,7 +13314,7 @@
   },
   {
    "file": "SECURE-CODING_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "eeb383959bcafb3045dc3690c09be00dc61ed860b780009fbd39f106b93beeff",
+   "sha256": "6795dd30a974cc13c5c419bd80f082b99a035367ffaac9a1820a036e521b2002",
    "size": 782,
    "course": "SECURE-CODING",
    "kind": "announcement",
@@ -13325,7 +13325,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-bm-2021"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -13380,7 +13380,7 @@
   },
   {
    "file": "TAR101_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "fc5abcb818191ffb08270758692167631ee8dea2a5bb79172d8790c66c37adc0",
+   "sha256": "1aac06f77995ede6254b975078570b4af70b0ca541bcdcfafbf2c44d56bbc711",
    "size": 934,
    "course": "TAR101",
    "kind": "announcement",
@@ -13391,7 +13391,7 @@
     "type": "whatsapp",
     "ref": "merged:gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -13919,7 +13919,7 @@
   },
   {
    "file": "TAR102_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "2e93b3a339e29121f1ba3551e0ca89e92ee7b2ff4d7d22bbc3c3f9b1e3307f6f",
+   "sha256": "e8352759e186906062206e894b397117d716d85dc8066827815869d74441b0a2",
    "size": 818,
    "course": "TAR102",
    "kind": "announcement",
@@ -13930,7 +13930,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-ceng-2023-muh"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -14053,7 +14053,7 @@
   },
   {
    "file": "TUR101_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "2de277f3b235f47dd79b0038534594dbd7950dfd33ff22f7ef2ff5b217bed2e1",
+   "sha256": "2966759d52d742fe439c03c4592048f3d010556db3c794df4552a96cf3497f46",
    "size": 1286,
    "course": "TUR101",
    "kind": "announcement",
@@ -14064,7 +14064,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0,gazi-mf-bm-2-sinif"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",
@@ -14181,7 +14181,7 @@
   },
   {
    "file": "TUR102_announcement_sohbetten-sinav-bilgileri.md",
-   "sha256": "6a258dc58be67f7d52487f680b9af961d22fcaa6efe0ed9e951376ef8b4c1c36",
+   "sha256": "e8e0a5068196e48ce6a6492f2d66de815a812457bdd447d5c1c3d049fbe8930b",
    "size": 329,
    "course": "TUR102",
    "kind": "announcement",
@@ -14192,7 +14192,7 @@
     "type": "whatsapp",
     "ref": "merged:ceng-2-0"
    },
-   "added": "2026-12-06",
+   "added": "2026-12-13",
    "status": "unverified",
    "scan": {
     "verdict": "ok",

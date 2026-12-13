@@ -1,5 +1,5 @@
 file: BM207_announcement_sohbetten-sinav-bilgileri.md
-sha256: bd3f80c6cb7fbed271bcf8c4d2ec601da8613a38d42af0c4134003dbd6e9745a
+sha256: 7d8db4c85cb80821226adb3292a0070bddaad3be4751d610a73b6e4165bd488e
 size: 2164
 course: BM207
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:ceng-2-0,gazi-ceng-2023-muh,gazi-mf-bm-2-sinif,gaziuni-mf-ceng23
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok

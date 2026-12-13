@@ -1,5 +1,5 @@
 file: CENG442_announcement_sohbetten-sinav-bilgileri.md
-sha256: 58a23ee364ca5dbe321b583e5944e6e51f38d09fd2b4749e9c4aa2bb3a5e945a
+sha256: c431aadedf86ede3840ee5706cd4967a5fe0a67c912dfeb06f079fc249680b8a
 size: 693
 course: CENG442
 kind: announcement
@@ -9,7 +9,7 @@ handwritten: false
 source:
   type: whatsapp
   ref: merged:gazi-bm-2021,messy-from-you
-added: '2026-12-06'
+added: '2026-12-13'
 status: unverified
 scan:
   verdict: ok
